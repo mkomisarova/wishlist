@@ -63,6 +63,8 @@ const CATEGORY_LV = {
   "Одежда": "Apģērbs",
   "Еда и напитки": "Ēdieni un dzērieni",
   "Книги": "Grāmatas",
+  "Настольные игры": "Galda spēles",
+  "Другое": "Cits",
 };
 
 function categoryLabel(category) {
@@ -238,6 +240,17 @@ function normalize(raw, index) {
     quantityType: raw.quantityType === "multiple" ? "multiple" : "single",
     image: raw.image || "",
     added: raw.added || "",
+    // Optional "parts": one card for a family of things (e.g. the EXIT
+    // games), where each part has its own claim tick. Each part's id is its
+    // own claim document, exactly like an item id.
+    parts: Array.isArray(raw.parts)
+      ? raw.parts.map((part) => ({
+          id: String(part.id),
+          name: part.name || "",
+          nameLv: part.name_lv || part.name || "",
+          link: part.link || "",
+        }))
+      : [],
     _order: index,
   };
 }
@@ -327,7 +340,8 @@ function matchesFilters(item) {
   if (state.search) {
     const name = LANG === "lv" ? item.nameLv : item.name;
     const description = LANG === "lv" ? item.descriptionLv : item.description;
-    const haystack = `${name} ${description}`.toLowerCase();
+    const partNames = item.parts.map((p) => (LANG === "lv" ? p.nameLv : p.name)).join(" ");
+    const haystack = `${name} ${description} ${partNames}`.toLowerCase();
     if (!haystack.includes(state.search)) return false;
   }
   return true;
@@ -371,8 +385,12 @@ function render() {
 }
 
 function renderCard(item) {
-  const isSingle = item.quantityType === "single";
-  const claimed = isSingle && !!claims[item.id];
+  const hasParts = item.parts.length > 0;
+  const isSingle = item.quantityType === "single" && !hasParts;
+  // A card with parts only counts as taken once every part is.
+  const claimed = hasParts
+    ? item.parts.every((p) => !!claims[p.id])
+    : isSingle && !!claims[item.id];
 
   const card = document.createElement("div");
   card.className =
@@ -433,32 +451,18 @@ function renderCard(item) {
   price.textContent = formatPrice(item);
   body.appendChild(price);
 
+  if (hasParts) body.appendChild(renderParts(item));
+
   const footer = document.createElement("div");
   footer.className = "card-footer";
 
   // The link lives on the card name, so the footer just holds the claim tick.
   footer.appendChild(document.createElement("span"));
 
-  if (isSingle) {
-    const toggle = document.createElement("label");
-    toggle.className = "claim-toggle" + (claimed ? " checked" : "");
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.checked = claimed;
-    checkbox.disabled = !db;
-    if (!db) toggle.title = t("claim-disabled-title");
-    checkbox.addEventListener("change", () => {
-      const wanted = checkbox.checked;
-      setClaim(item.id, wanted).catch((err) => {
-        checkbox.checked = !wanted;
-        alert(t("claim-save-error-prefix") + err.message);
-      });
-    });
-    const labelText = document.createElement("span");
-    labelText.textContent = claimed ? t("claimed") : t("claim-cta");
-    toggle.appendChild(checkbox);
-    toggle.appendChild(labelText);
-    footer.appendChild(toggle);
+  if (hasParts) {
+    // The ticks live in the parts list above; nothing extra down here.
+  } else if (isSingle) {
+    footer.appendChild(makeClaimToggle(item.id, claimed));
   } else {
     const badge = document.createElement("span");
     badge.className = "multi-badge";
@@ -469,6 +473,57 @@ function renderCard(item) {
   body.appendChild(footer);
   card.appendChild(body);
   return card;
+}
+
+function makeClaimToggle(claimId, claimed) {
+  const toggle = document.createElement("label");
+  toggle.className = "claim-toggle" + (claimed ? " checked" : "");
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.checked = claimed;
+  checkbox.disabled = !db;
+  if (!db) toggle.title = t("claim-disabled-title");
+  checkbox.addEventListener("change", () => {
+    const wanted = checkbox.checked;
+    setClaim(claimId, wanted).catch((err) => {
+      checkbox.checked = !wanted;
+      alert(t("claim-save-error-prefix") + err.message);
+    });
+  });
+  const labelText = document.createElement("span");
+  labelText.textContent = claimed ? t("claimed") : t("claim-cta");
+  toggle.appendChild(checkbox);
+  toggle.appendChild(labelText);
+  return toggle;
+}
+
+function renderParts(item) {
+  const list = document.createElement("ul");
+  list.className = "card-parts";
+  item.parts.forEach((part) => {
+    const partClaimed = !!claims[part.id];
+    const row = document.createElement("li");
+    row.className = "card-part" + (partClaimed ? " is-claimed" : "");
+
+    const partName = LANG === "lv" ? part.nameLv : part.name;
+    let nameEl;
+    if (part.link) {
+      nameEl = document.createElement("a");
+      nameEl.className = "card-name-link";
+      nameEl.href = part.link;
+      nameEl.target = "_blank";
+      nameEl.rel = "noopener noreferrer";
+    } else {
+      nameEl = document.createElement("span");
+    }
+    nameEl.classList.add("card-part-name");
+    nameEl.textContent = partName;
+
+    row.appendChild(nameEl);
+    row.appendChild(makeClaimToggle(part.id, partClaimed));
+    list.appendChild(row);
+  });
+  return list;
 }
 
 // ---- Go ----

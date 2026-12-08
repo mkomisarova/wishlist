@@ -57,6 +57,82 @@
     "image": "images/dior-rose-gold-glow.jpg"
   },
   {
+    "id": "sdj-cheirosa-62-intense-mist",
+    "name": "Sol de Janeiro Cheirosa 62 Intense Perfume Mist",
+    "description": "90 мл",
+    "description_lv": "90 ml",
+    "priceMin": 35,
+    "priceMax": null,
+    "priceLabel": "~€35",
+    "currency": "EUR",
+    "category": "Красота",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-cheirosa-62-intense-perfume-mist/",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/sdj-cheirosa-62-intense-mist.jpg"
+  },
+  {
+    "id": "sdj-bum-bum-cream-240",
+    "name": "Sol de Janeiro Brazilian Bum Bum Cream",
+    "description": "Большая банка, 240 мл",
+    "description_lv": "Lielā burka, 240 ml",
+    "priceMin": 45,
+    "priceMax": null,
+    "priceLabel": "~€45",
+    "currency": "EUR",
+    "category": "Красота",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-brazilian-bum-bum-cream/",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/sdj-bum-bum-cream-240.jpg"
+  },
+  {
+    "id": "sdj-brazilian-play-body-wash",
+    "name": "Sol de Janeiro Brazilian Play гель для душа",
+    "name_lv": "Sol de Janeiro Brazilian Play dušas želeja",
+    "description": "Moisturizing Shower Cream-Gel",
+    "priceMin": 25,
+    "priceMax": null,
+    "priceLabel": "~€25",
+    "currency": "EUR",
+    "category": "Красота",
+    "link": "https://soldejaneiro.com/products/brazilian-play-moisturizing-shower-cream-gel-pistachio-caramel",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/sdj-brazilian-play-body-wash.jpg"
+  },
+  {
+    "id": "sdj-body-badalada",
+    "name": "Sol de Janeiro Body Badalada крем для тела",
+    "name_lv": "Sol de Janeiro Body Badalada ķermeņa losjons",
+    "description": "Vitamin-Infused Lotion, 400 мл",
+    "description_lv": "Vitamin-Infused Lotion, 400 ml",
+    "priceMin": 30,
+    "priceMax": null,
+    "priceLabel": "~€30",
+    "currency": "EUR",
+    "category": "Красота",
+    "link": "https://soldejaneiro.com/products/body-badalada-lotion",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/sdj-body-badalada.jpg"
+  },
+  {
+    "id": "sdj-jelly-perfume-balm",
+    "name": "Sol de Janeiro Jelly Perfume Balm",
+    "description": "Желейные духи, Cheirosa 62",
+    "description_lv": "Želejas smaržas, Cheirosa 62",
+    "priceMin": 25,
+    "priceMax": null,
+    "priceLabel": "~€25",
+    "currency": "EUR",
+    "category": "Красота",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-cheirosa-62-jelly-perfume-balm/",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/sdj-jelly-perfume-balm.jpg"
+  },
+  {
     "id": "pink-digital-camera",
     "name": "Маленькая дигитальная розовая камера",
     "name_lv": "Maza digitālā rozā kamera",
@@ -159,6 +235,118 @@
     "image": "images/bordallo-cabbage-15.jpg"
   },
   {
+    "id": "ego-board-game",
+    "name": "Ego (Brain Games)",
+    "description": "Чёрная коробка с жёлтой точкой",
+    "description_lv": "Melna kaste ar dzeltenu punktu",
+    "priceMin": 25,
+    "priceMax": null,
+    "priceLabel": "€25",
+    "currency": "EUR",
+    "category": "Настольные игры",
+    "link": "https://www.brain-games.lv/products/ego-lv-galda-spele",
+    "starred": false,
+    "quantityType": "single",
+    "image": ""
+  },
+  {
+    "id": "6-nem-board-game",
+    "name": "6. ņem! (Brain Games)",
+    "description": "",
+    "priceMin": 14,
+    "priceMax": null,
+    "priceLabel": "€14",
+    "currency": "EUR",
+    "category": "Настольные игры",
+    "link": "https://www.brain-games.lv/products/6-nem-galda-spele",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/6-nem.jpg"
+  },
+  {
+    "id": "saderesim-2",
+    "name": "Saderēsim 2 (Brain Games)",
+    "description": "",
+    "priceMin": 25,
+    "priceMax": null,
+    "priceLabel": "€25",
+    "currency": "EUR",
+    "category": "Настольные игры",
+    "link": "https://www.brain-games.lv/products/saderesim-2",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/saderesim-2.jpg"
+  },
+  {
+    "id": "exit-games",
+    "name": "Игры EXIT (Brain Games)",
+    "name_lv": "EXIT spēles (Brain Games)",
+    "description": "Любая из этих — отметь ту, которую покупаешь",
+    "description_lv": "Jebkura no šīm — atzīmē to, kuru pērc",
+    "priceMin": 18,
+    "priceMax": null,
+    "priceLabel": "€18 за штуку",
+    "priceLabel_lv": "€18 gabalā",
+    "currency": "EUR",
+    "category": "Настольные игры",
+    "link": "",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/exit-games.jpg",
+    "parts": [
+      {
+        "id": "exit-theft-on-the-mississippi",
+        "name": "Theft on the Mississippi",
+        "link": "https://www.brain-games.lv/products/exit-the-game-theft-on-the-mississippi"
+      },
+      {
+        "id": "exit-the-stormy-flight",
+        "name": "The Stormy Flight",
+        "link": "https://www.brain-games.lv/products/exit-the-game-the-stormy-flight"
+      },
+      {
+        "id": "exit-the-forbidden-castle",
+        "name": "The Forbidden Castle",
+        "link": "https://www.brain-games.lv/products/exit-the-forbidden-castle-galda-spele"
+      },
+      {
+        "id": "exit-the-forgotten-island",
+        "name": "The Forgotten Island",
+        "link": "https://www.brain-games.lv/products/exit-the-forgotten-island-galda-spele"
+      },
+      {
+        "id": "exit-the-haunted-roller-coaster",
+        "name": "The Haunted Roller Coaster",
+        "link": "https://www.brain-games.lv/products/exit-the-haunted-roller-coaster-1"
+      },
+      {
+        "id": "exit-kidnapped-in-fortune-city",
+        "name": "Kidnapped in Fortune City",
+        "link": "https://www.brain-games.lv/products/exit-kidnapped-in-fortune-city"
+      },
+      {
+        "id": "exit-the-cursed-labyrinth",
+        "name": "The Cursed Labyrinth",
+        "link": "https://www.brain-games.lv/products/exit-the-cursed-labyrinth-galda-spele"
+      },
+      {
+        "id": "exit-cemetery-of-the-knight",
+        "name": "Cemetery of the Knight",
+        "link": "https://www.brain-games.lv/products/exit-cemetery-of-the-knight"
+      },
+      {
+        "id": "exit-the-sunken-treasure",
+        "name": "The Sunken Treasure",
+        "link": "https://www.brain-games.lv/products/exit-the-sunken-treasure-galda-spele"
+      },
+      {
+        "id": "exit-the-house-of-riddles",
+        "name": "The House of Riddles",
+        "link": "https://www.brain-games.lv/products/exit-the-house-of-riddles"
+      }
+    ]
+  },
+  {
     "id": "make-your-brain-work",
     "name": "Make Your Brain Work",
     "description": "Amy Brann",
@@ -171,6 +359,22 @@
     "starred": false,
     "quantityType": "single",
     "image": "images/make-your-brain-work.jpg"
+  },
+  {
+    "id": "bose-qc-ultra-sandstone",
+    "name": "Наушники Bose QuietComfort Ultra, бежевые",
+    "name_lv": "Bose QuietComfort Ultra austiņas, bēšas",
+    "description": "Цвет Sandstone",
+    "description_lv": "Krāsa Sandstone",
+    "priceMin": 350,
+    "priceMax": null,
+    "priceLabel": "~€350",
+    "currency": "EUR",
+    "category": "Техника",
+    "link": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html?dwvar_QCUH-HEADPHONEARN_color=SANDSTONE",
+    "starred": false,
+    "quantityType": "single",
+    "image": "images/bose-qc-ultra-sandstone.jpg"
   },
   {
     "id": "massage-chair-cover",
@@ -201,6 +405,22 @@
     "starred": false,
     "quantityType": "single",
     "image": "images/liene-pixcut-s1.jpg"
+  },
+  {
+    "id": "money-big-purchase",
+    "name": "Деньги на большую покупку",
+    "name_lv": "Nauda lielam pirkumam",
+    "description": "Любая сумма",
+    "description_lv": "Jebkura summa",
+    "priceMin": null,
+    "priceMax": null,
+    "priceLabel": "",
+    "currency": "EUR",
+    "category": "Другое",
+    "link": "",
+    "starred": false,
+    "quantityType": "multiple",
+    "image": ""
   },
   {
     "id": "butter-squishy",

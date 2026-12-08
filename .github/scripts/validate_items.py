@@ -86,6 +86,30 @@ for idx, item in enumerate(items, start=1):
     if qty not in ("single", "multiple"):
         fail(f'{where}: "quantityType" must be "single" or "multiple", not "{qty}".')
 
+    # "parts": one card for a family of things, each with its own claim
+    # tick — so every part id shares the same id space as item ids.
+    parts = item.get("parts")
+    if parts is not None:
+        if not isinstance(parts, list) or not parts:
+            fail(f'{where}: "parts" must be a non-empty list.')
+        else:
+            for pidx, part in enumerate(parts, start=1):
+                pwhere = f"{where}, part {pidx}"
+                if not isinstance(part, dict):
+                    fail(f"{pwhere}: should be an object wrapped in {{ }}.")
+                    continue
+                pid = part.get("id")
+                if not pid or not isinstance(pid, str):
+                    fail(f'{pwhere}: needs a non-empty text "id".')
+                    continue
+                if pid in seen_ids:
+                    fail(f'{pwhere}: duplicate id "{pid}" — two things would share the same claim tick.')
+                seen_ids.add(pid)
+                if len(pid) > 64:
+                    fail(f'{pwhere}: id "{pid}" is longer than 64 characters.')
+                if not part.get("name"):
+                    fail(f'{pwhere}: needs a "name".')
+
     image = item.get("image", "")
     if image:
         if not os.path.exists(os.path.join(ROOT, image)):

@@ -306,6 +306,35 @@ main {
   border-color: var(--claimed);
 }
 
+/* One card holding several separately-claimable things (the EXIT games). */
+.card-parts {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-part {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.card-part .claim-toggle {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+}
+
+.card-part.is-claimed .card-part-name {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
 .multi-badge {
   font-size: 0.78rem;
   color: var(--text-muted);
