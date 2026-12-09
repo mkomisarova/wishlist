@@ -96,7 +96,7 @@
     "priceLabel": "~€25",
     "currency": "EUR",
     "category": "Красота",
-    "link": "https://soldejaneiro.com/products/brazilian-play-moisturizing-shower-cream-gel-pistachio-caramel",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-brazilian-4-play-moisturizing-shower-2/?item=60933",
     "starred": false,
     "quantityType": "single",
     "image": "images/sdj-brazilian-play-body-wash.jpg"
@@ -112,7 +112,7 @@
     "priceLabel": "~€30",
     "currency": "EUR",
     "category": "Красота",
-    "link": "https://soldejaneiro.com/products/body-badalada-lotion",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-body-badalada-lotion/?item=73840",
     "starred": false,
     "quantityType": "single",
     "image": "images/sdj-body-badalada.jpg"
@@ -236,9 +236,9 @@
   },
   {
     "id": "ego-board-game",
-    "name": "Ego (Brain Games)",
-    "description": "Чёрная коробка с жёлтой точкой",
-    "description_lv": "Melna kaste ar dzeltenu punktu",
+    "name": "Ego Gold (Trefl)",
+    "description": "Чёрная коробка с жёлтым кругом",
+    "description_lv": "Melna kaste ar dzeltenu apli",
     "priceMin": 25,
     "priceMax": null,
     "priceLabel": "€25",
@@ -247,7 +247,7 @@
     "link": "https://www.brain-games.lv/products/ego-lv-galda-spele",
     "starred": false,
     "quantityType": "single",
-    "image": ""
+    "image": "images/ego-gold.jpg"
   },
   {
     "id": "6-nem-board-game",
@@ -361,20 +361,20 @@
     "image": "images/make-your-brain-work.jpg"
   },
   {
-    "id": "bose-qc-ultra-sandstone",
-    "name": "Наушники Bose QuietComfort Ultra, бежевые",
-    "name_lv": "Bose QuietComfort Ultra austiņas, bēšas",
-    "description": "Цвет Sandstone",
-    "description_lv": "Krāsa Sandstone",
+    "id": "bose-qc-ultra-white-smoke",
+    "name": "Наушники Bose QuietComfort Ultra, белые",
+    "name_lv": "Bose QuietComfort Ultra austiņas, baltas",
+    "description": "Цвет White Smoke",
+    "description_lv": "Krāsa White Smoke",
     "priceMin": 350,
     "priceMax": null,
     "priceLabel": "~€350",
     "currency": "EUR",
     "category": "Техника",
-    "link": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html?dwvar_QCUH-HEADPHONEARN_color=SANDSTONE",
+    "link": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html?dwvar_QCUH-HEADPHONEARN_color=WHITE+SMOKE",
     "starred": false,
     "quantityType": "single",
-    "image": "images/bose-qc-ultra-sandstone.jpg"
+    "image": "images/bose-qc-ultra-white-smoke.jpg"
   },
   {
     "id": "massage-chair-cover",
