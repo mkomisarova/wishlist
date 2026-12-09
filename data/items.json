@@ -96,7 +96,7 @@
     "priceLabel": "~€25",
     "currency": "EUR",
     "category": "Красота",
-    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-brazilian-4-play-moisturizing-shower-2/?item=60933",
+    "link": "https://www.douglas.lv/lv/katalogs/sol-de-janeiro-brazilian-4-play-moisturizing-shower-2/?item=62389",
     "starred": false,
     "quantityType": "single",
     "image": "images/sdj-brazilian-play-body-wash.jpg"
@@ -236,18 +236,17 @@
   },
   {
     "id": "ego-board-game",
-    "name": "Ego Gold (Trefl)",
-    "description": "Чёрная коробка с жёлтым кругом",
-    "description_lv": "Melna kaste ar dzeltenu apli",
-    "priceMin": 25,
+    "name": "Ego Emotions (Trefl)",
+    "description": "",
+    "priceMin": 8,
     "priceMax": null,
-    "priceLabel": "€25",
+    "priceLabel": "€8",
     "currency": "EUR",
     "category": "Настольные игры",
-    "link": "https://www.brain-games.lv/products/ego-lv-galda-spele",
+    "link": "https://aio.lv/en/product--trefl-02214t--4326836",
     "starred": false,
     "quantityType": "single",
-    "image": "images/ego-gold.jpg"
+    "image": "images/ego-emotions.jpg"
   },
   {
     "id": "6-nem-board-game",
@@ -420,7 +419,7 @@
     "link": "",
     "starred": false,
     "quantityType": "multiple",
-    "image": ""
+    "image": "images/money-big-purchase.jpg"
   },
   {
     "id": "butter-squishy",
